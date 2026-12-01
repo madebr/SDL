@@ -265,10 +265,10 @@ static void loop(void)
         }
     }
 
+    (void)fpsdelay;
 #ifndef SDL_PLATFORM_EMSCRIPTEN
     SDL_Delay(fpsdelay);
 #endif
-
     for (i = 0; i < state->num_windows; ++i) {
         if (state->windows[i] == NULL) {
             continue;
